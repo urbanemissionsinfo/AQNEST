@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="188">
+        <Style id="195">
+            <LineStyle id="197">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="196">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="190">
+            <name>gaya</name>
+            <styleUrl>#195</styleUrl>
+            <Polygon id="189">
+                <outerBoundaryIs>
+                    <LinearRing id="193">
+                        <coordinates>84.85,24.65,0.0 84.85,24.95,0.0 85.14999999999999,24.95,0.0 85.14999999999999,24.65,0.0 84.85,24.65,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

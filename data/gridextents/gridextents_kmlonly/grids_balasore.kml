@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="683">
+        <Style id="690">
+            <LineStyle id="692">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="691">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="685">
+            <name>balasore</name>
+            <styleUrl>#690</styleUrl>
+            <Polygon id="684">
+                <outerBoundaryIs>
+                    <LinearRing id="688">
+                        <coordinates>86.75,21.35,0.0 86.75,21.650000000000002,0.0 87.05,21.650000000000002,0.0 87.05,21.35,0.0 86.75,21.35,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

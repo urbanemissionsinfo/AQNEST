@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="606">
+        <Style id="613">
+            <LineStyle id="615">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="614">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="608">
+            <name>nagpur</name>
+            <styleUrl>#613</styleUrl>
+            <Polygon id="607">
+                <outerBoundaryIs>
+                    <LinearRing id="611">
+                        <coordinates>78.85,20.95,0.0 78.85,21.349999999999998,0.0 79.25,21.349999999999998,0.0 79.25,20.95,0.0 78.85,20.95,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="991">
+        <Style id="998">
+            <LineStyle id="1000">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="999">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="993">
+            <name>jhansi</name>
+            <styleUrl>#998</styleUrl>
+            <Polygon id="992">
+                <outerBoundaryIs>
+                    <LinearRing id="996">
+                        <coordinates>78.4,25.3,0.0 78.4,25.6,0.0 78.7,25.6,0.0 78.7,25.3,0.0 78.4,25.3,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

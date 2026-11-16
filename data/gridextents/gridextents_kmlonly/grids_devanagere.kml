@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="419">
+        <Style id="426">
+            <LineStyle id="428">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="427">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="421">
+            <name>devanagere</name>
+            <styleUrl>#426</styleUrl>
+            <Polygon id="420">
+                <outerBoundaryIs>
+                    <LinearRing id="424">
+                        <coordinates>75.75,14.3,0.0 75.75,14.600000000000001,0.0 76.05,14.600000000000001,0.0 76.05,14.3,0.0 75.75,14.3,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

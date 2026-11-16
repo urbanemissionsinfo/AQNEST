@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1046">
+        <Style id="1053">
+            <LineStyle id="1055">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="1054">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="1048">
+            <name>moradabad</name>
+            <styleUrl>#1053</styleUrl>
+            <Polygon id="1047">
+                <outerBoundaryIs>
+                    <LinearRing id="1051">
+                        <coordinates>78.65,28.7,0.0 78.65,29.0,0.0 78.95,29.0,0.0 78.95,28.7,0.0 78.65,28.7,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

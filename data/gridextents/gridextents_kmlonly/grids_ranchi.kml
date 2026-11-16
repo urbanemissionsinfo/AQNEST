@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="397">
+        <Style id="404">
+            <LineStyle id="406">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="405">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="399">
+            <name>ranchi</name>
+            <styleUrl>#404</styleUrl>
+            <Polygon id="398">
+                <outerBoundaryIs>
+                    <LinearRing id="402">
+                        <coordinates>85.15,23.15,0.0 85.15,23.549999999999997,0.0 85.55000000000001,23.549999999999997,0.0 85.55000000000001,23.15,0.0 85.15,23.15,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

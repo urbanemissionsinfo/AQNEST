@@ -53,7 +53,7 @@ function getPopulationAtPoint(lat, lng) {
   return (val === tifNodata || val < 0) ? 0 : val;
 }
 // ── CPCB CSV MONITOR SITES ────────────────────────────────────
-const CSV_PATH = 'data/cpcb_sites_202607.csv';
+const CSV_PATH = 'data/monitors_india_cpcb_2026.10.csv';
 let csvMonitors = [];   // [{lat, lng, site_id, location_name, city_name, state_name, marker}]
 
 // ── UPDATED CPCB CSV MONITOR SITES ────────────────────────────
@@ -67,7 +67,8 @@ async function loadCsvMonitors() {
         lat: lat, lng: lng,
         site_id: r.site_id, location_name: r.location_name,
         city_name: r.city_name, district_name: r.district_name,
-        state_name: r.state_name, ncap_city_flag: r.ncap_city_flag,
+        state_name: r.state_name,
+        // ncap_city_flag: r.ncap_city_flag,
         marker: null,
         buffer: null // Added to store the circle instance
       };

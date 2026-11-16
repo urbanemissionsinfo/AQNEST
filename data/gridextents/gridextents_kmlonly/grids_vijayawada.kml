@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="100">
+        <Style id="107">
+            <LineStyle id="109">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="108">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="102">
+            <name>vijayawada</name>
+            <styleUrl>#107</styleUrl>
+            <Polygon id="101">
+                <outerBoundaryIs>
+                    <LinearRing id="105">
+                        <coordinates>80.3,16.2,0.0 80.3,16.7,0.0 80.8,16.7,0.0 80.8,16.2,0.0 80.3,16.2,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

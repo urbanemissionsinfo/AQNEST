@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="375">
+        <Style id="382">
+            <LineStyle id="384">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="383">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="377">
+            <name>dhanbad</name>
+            <styleUrl>#382</styleUrl>
+            <Polygon id="376">
+                <outerBoundaryIs>
+                    <LinearRing id="380">
+                        <coordinates>86.0,23.55,0.0 86.0,23.95,0.0 86.6,23.95,0.0 86.6,23.55,0.0 86.0,23.55,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

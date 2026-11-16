@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="771">
+        <Style id="778">
+            <LineStyle id="780">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="779">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="773">
+            <name>pathankot</name>
+            <styleUrl>#778</styleUrl>
+            <Polygon id="772">
+                <outerBoundaryIs>
+                    <LinearRing id="776">
+                        <coordinates>75.5,32.1,0.0 75.5,32.4,0.0 75.8,32.4,0.0 75.8,32.1,0.0 75.5,32.1,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

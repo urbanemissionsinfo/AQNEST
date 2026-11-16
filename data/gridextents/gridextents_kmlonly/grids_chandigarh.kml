@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="221">
+        <Style id="228">
+            <LineStyle id="230">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="229">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="223">
+            <name>chandigarh</name>
+            <styleUrl>#228</styleUrl>
+            <Polygon id="222">
+                <outerBoundaryIs>
+                    <LinearRing id="226">
+                        <coordinates>76.55,30.5,0.0 76.55,30.9,0.0 77.05,30.9,0.0 77.05,30.5,0.0 76.55,30.5,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

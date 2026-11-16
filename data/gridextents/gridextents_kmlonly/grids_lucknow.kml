@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1024">
+        <Style id="1031">
+            <LineStyle id="1033">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="1032">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="1026">
+            <name>lucknow</name>
+            <styleUrl>#1031</styleUrl>
+            <Polygon id="1025">
+                <outerBoundaryIs>
+                    <LinearRing id="1029">
+                        <coordinates>80.65,26.6,0.0 80.65,27.200000000000003,0.0 81.25,27.200000000000003,0.0 81.25,26.6,0.0 80.65,26.6,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

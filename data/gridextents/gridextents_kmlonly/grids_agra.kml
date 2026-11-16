@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="914">
+        <Style id="921">
+            <LineStyle id="923">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="922">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="916">
+            <name>agra</name>
+            <styleUrl>#921</styleUrl>
+            <Polygon id="915">
+                <outerBoundaryIs>
+                    <LinearRing id="919">
+                        <coordinates>77.8,27.0,0.0 77.8,27.4,0.0 78.2,27.4,0.0 78.2,27.0,0.0 77.8,27.0,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

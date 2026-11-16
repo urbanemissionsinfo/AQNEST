@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="881">
+        <Style id="888">
+            <LineStyle id="890">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="889">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="883">
+            <name>trichy</name>
+            <styleUrl>#888</styleUrl>
+            <Polygon id="882">
+                <outerBoundaryIs>
+                    <LinearRing id="886">
+                        <coordinates>78.55,10.65,0.0 78.55,10.950000000000001,0.0 78.85,10.950000000000001,0.0 78.85,10.65,0.0 78.55,10.65,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

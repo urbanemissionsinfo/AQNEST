@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="331">
+        <Style id="338">
+            <LineStyle id="340">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="339">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="333">
+            <name>paontasahib</name>
+            <styleUrl>#338</styleUrl>
+            <Polygon id="332">
+                <outerBoundaryIs>
+                    <LinearRing id="336">
+                        <coordinates>77.5,30.3,0.0 77.5,30.5,0.0 77.7,30.5,0.0 77.7,30.3,0.0 77.5,30.3,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

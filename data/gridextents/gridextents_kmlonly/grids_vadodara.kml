@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="298">
+        <Style id="305">
+            <LineStyle id="307">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="306">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="300">
+            <name>vadodara</name>
+            <styleUrl>#305</styleUrl>
+            <Polygon id="299">
+                <outerBoundaryIs>
+                    <LinearRing id="303">
+                        <coordinates>73.05,22.15,0.0 73.05,22.45,0.0 73.35,22.45,0.0 73.35,22.15,0.0 73.05,22.15,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="980">
+        <Style id="987">
+            <LineStyle id="989">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="988">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="982">
+            <name>gorakhpur</name>
+            <styleUrl>#987</styleUrl>
+            <Polygon id="981">
+                <outerBoundaryIs>
+                    <LinearRing id="985">
+                        <coordinates>83.25,26.65,0.0 83.25,26.95,0.0 83.55,26.95,0.0 83.55,26.65,0.0 83.25,26.65,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

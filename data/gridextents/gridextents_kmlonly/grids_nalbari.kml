@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="155">
+        <Style id="162">
+            <LineStyle id="164">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="163">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="157">
+            <name>nalbari</name>
+            <styleUrl>#162</styleUrl>
+            <Polygon id="156">
+                <outerBoundaryIs>
+                    <LinearRing id="160">
+                        <coordinates>91.3,26.3,0.0 91.3,26.6,0.0 91.6,26.6,0.0 91.6,26.3,0.0 91.3,26.3,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

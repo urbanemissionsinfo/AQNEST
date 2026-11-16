@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="276">
+        <Style id="283">
+            <LineStyle id="285">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="284">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="278">
+            <name>rajkot</name>
+            <styleUrl>#283</styleUrl>
+            <Polygon id="277">
+                <outerBoundaryIs>
+                    <LinearRing id="281">
+                        <coordinates>70.65,22.15,0.0 70.65,22.45,0.0 70.95,22.45,0.0 70.95,22.15,0.0 70.65,22.15,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="199">
+        <Style id="206">
+            <LineStyle id="208">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="207">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="201">
+            <name>muzaffarpur</name>
+            <styleUrl>#206</styleUrl>
+            <Polygon id="200">
+                <outerBoundaryIs>
+                    <LinearRing id="204">
+                        <coordinates>85.25,26.0,0.0 85.25,26.3,0.0 85.55,26.3,0.0 85.55,26.0,0.0 85.25,26.0,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

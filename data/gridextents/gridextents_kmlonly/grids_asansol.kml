@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1112">
+        <Style id="1119">
+            <LineStyle id="1121">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="1120">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="1114">
+            <name>asansol</name>
+            <styleUrl>#1119</styleUrl>
+            <Polygon id="1113">
+                <outerBoundaryIs>
+                    <LinearRing id="1117">
+                        <coordinates>86.8,23.4,0.0 86.8,23.799999999999997,0.0 87.39999999999999,23.799999999999997,0.0 87.39999999999999,23.4,0.0 86.8,23.4,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

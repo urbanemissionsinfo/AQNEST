@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="826">
+        <Style id="833">
+            <LineStyle id="835">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="834">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="828">
+            <name>kota</name>
+            <styleUrl>#833</styleUrl>
+            <Polygon id="827">
+                <outerBoundaryIs>
+                    <LinearRing id="831">
+                        <coordinates>75.7,25.0,0.0 75.7,25.3,0.0 76.0,25.3,0.0 76.0,25.0,0.0 75.7,25.0,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

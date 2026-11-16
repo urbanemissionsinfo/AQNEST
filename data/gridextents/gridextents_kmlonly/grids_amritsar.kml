@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="716">
+        <Style id="723">
+            <LineStyle id="725">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="724">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="718">
+            <name>amritsar</name>
+            <styleUrl>#723</styleUrl>
+            <Polygon id="717">
+                <outerBoundaryIs>
+                    <LinearRing id="721">
+                        <coordinates>74.65,31.4,0.0 74.65,31.799999999999997,0.0 75.05000000000001,31.799999999999997,0.0 75.05000000000001,31.4,0.0 74.65,31.4,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

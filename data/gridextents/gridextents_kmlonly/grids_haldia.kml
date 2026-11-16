@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1123">
+        <Style id="1130">
+            <LineStyle id="1132">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="1131">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="1125">
+            <name>haldia</name>
+            <styleUrl>#1130</styleUrl>
+            <Polygon id="1124">
+                <outerBoundaryIs>
+                    <LinearRing id="1128">
+                        <coordinates>87.85,21.85,0.0 87.85,22.25,0.0 88.25,22.25,0.0 88.25,21.85,0.0 87.85,21.85,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="573">
+        <Style id="580">
+            <LineStyle id="582">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="581">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="575">
+            <name>kolhapur</name>
+            <styleUrl>#580</styleUrl>
+            <Polygon id="574">
+                <outerBoundaryIs>
+                    <LinearRing id="578">
+                        <coordinates>74.1,16.6,0.0 74.1,17.0,0.0 74.69999999999999,17.0,0.0 74.69999999999999,16.6,0.0 74.1,16.6,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

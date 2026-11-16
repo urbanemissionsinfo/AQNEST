@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="837">
+        <Style id="844">
+            <LineStyle id="846">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="845">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="839">
+            <name>udaipur</name>
+            <styleUrl>#844</styleUrl>
+            <Polygon id="838">
+                <outerBoundaryIs>
+                    <LinearRing id="842">
+                        <coordinates>73.55,24.45,0.0 73.55,24.75,0.0 73.85,24.75,0.0 73.85,24.45,0.0 73.55,24.45,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

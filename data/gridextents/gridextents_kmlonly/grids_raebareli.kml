@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1057">
+        <Style id="1064">
+            <LineStyle id="1066">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="1065">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="1059">
+            <name>raebareli</name>
+            <styleUrl>#1064</styleUrl>
+            <Polygon id="1058">
+                <outerBoundaryIs>
+                    <LinearRing id="1062">
+                        <coordinates>81.1,26.1,0.0 81.1,26.400000000000002,0.0 81.39999999999999,26.400000000000002,0.0 81.39999999999999,26.1,0.0 81.1,26.1,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

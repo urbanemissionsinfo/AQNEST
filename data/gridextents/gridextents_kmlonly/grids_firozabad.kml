@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="958">
+        <Style id="965">
+            <LineStyle id="967">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="966">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="960">
+            <name>firozabad</name>
+            <styleUrl>#965</styleUrl>
+            <Polygon id="959">
+                <outerBoundaryIs>
+                    <LinearRing id="963">
+                        <coordinates>78.25,27.0,0.0 78.25,27.3,0.0 78.55,27.3,0.0 78.55,27.0,0.0 78.25,27.0,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

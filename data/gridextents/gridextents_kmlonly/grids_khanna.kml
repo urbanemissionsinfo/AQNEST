@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="738">
+        <Style id="745">
+            <LineStyle id="747">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="746">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="740">
+            <name>khanna</name>
+            <styleUrl>#745</styleUrl>
+            <Polygon id="739">
+                <outerBoundaryIs>
+                    <LinearRing id="743">
+                        <coordinates>76.1,30.55,0.0 76.1,30.85,0.0 76.39999999999999,30.85,0.0 76.39999999999999,30.55,0.0 76.1,30.55,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

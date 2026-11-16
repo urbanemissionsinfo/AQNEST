@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="804">
+        <Style id="811">
+            <LineStyle id="813">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="812">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="806">
+            <name>jaipur</name>
+            <styleUrl>#811</styleUrl>
+            <Polygon id="805">
+                <outerBoundaryIs>
+                    <LinearRing id="809">
+                        <coordinates>75.6,26.7,0.0 75.6,27.099999999999998,0.0 76.0,27.099999999999998,0.0 76.0,26.7,0.0 75.6,26.7,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="793">
+        <Style id="800">
+            <LineStyle id="802">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="801">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="795">
+            <name>alwar</name>
+            <styleUrl>#800</styleUrl>
+            <Polygon id="794">
+                <outerBoundaryIs>
+                    <LinearRing id="798">
+                        <coordinates>76.5,27.4,0.0 76.5,27.7,0.0 76.8,27.7,0.0 76.8,27.4,0.0 76.5,27.4,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="496">
+        <Style id="503">
+            <LineStyle id="505">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="504">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="498">
+            <name>sagar</name>
+            <styleUrl>#503</styleUrl>
+            <Polygon id="497">
+                <outerBoundaryIs>
+                    <LinearRing id="501">
+                        <coordinates>78.6,23.7,0.0 78.6,24.0,0.0 78.89999999999999,24.0,0.0 78.89999999999999,23.7,0.0 78.6,23.7,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

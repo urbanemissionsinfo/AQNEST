@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1002">
+        <Style id="1009">
+            <LineStyle id="1011">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="1010">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="1004">
+            <name>kanpur</name>
+            <styleUrl>#1009</styleUrl>
+            <Polygon id="1003">
+                <outerBoundaryIs>
+                    <LinearRing id="1007">
+                        <coordinates>80.15,26.25,0.0 80.15,26.65,0.0 80.55000000000001,26.65,0.0 80.55000000000001,26.25,0.0 80.15,26.25,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

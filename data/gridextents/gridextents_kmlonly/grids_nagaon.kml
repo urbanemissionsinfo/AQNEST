@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="144">
+        <Style id="151">
+            <LineStyle id="153">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="152">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="146">
+            <name>nagaon</name>
+            <styleUrl>#151</styleUrl>
+            <Polygon id="145">
+                <outerBoundaryIs>
+                    <LinearRing id="149">
+                        <coordinates>92.55,26.2,0.0 92.55,26.5,0.0 92.85,26.5,0.0 92.85,26.2,0.0 92.55,26.2,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

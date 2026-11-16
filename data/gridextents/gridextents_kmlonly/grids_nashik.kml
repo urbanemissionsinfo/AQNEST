@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="617">
+        <Style id="624">
+            <LineStyle id="626">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="625">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="619">
+            <name>nashik</name>
+            <styleUrl>#624</styleUrl>
+            <Polygon id="618">
+                <outerBoundaryIs>
+                    <LinearRing id="622">
+                        <coordinates>73.6,19.8,0.0 73.6,20.2,0.0 74.0,20.2,0.0 74.0,19.8,0.0 73.6,19.8,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="89">
+        <Style id="96">
+            <LineStyle id="98">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="97">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="91">
+            <name>srikakulam</name>
+            <styleUrl>#96</styleUrl>
+            <Polygon id="90">
+                <outerBoundaryIs>
+                    <LinearRing id="94">
+                        <coordinates>83.75,18.15,0.0 83.75,18.45,0.0 84.05,18.45,0.0 84.05,18.15,0.0 83.75,18.15,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

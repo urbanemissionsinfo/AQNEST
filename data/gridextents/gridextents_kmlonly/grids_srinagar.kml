@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="364">
+        <Style id="371">
+            <LineStyle id="373">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="372">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="366">
+            <name>srinagar</name>
+            <styleUrl>#371</styleUrl>
+            <Polygon id="365">
+                <outerBoundaryIs>
+                    <LinearRing id="369">
+                        <coordinates>74.65,33.95,0.0 74.65,34.25,0.0 74.95,34.25,0.0 74.95,33.95,0.0 74.65,33.95,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

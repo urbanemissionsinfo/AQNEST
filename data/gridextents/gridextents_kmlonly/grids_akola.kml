@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="507">
+        <Style id="514">
+            <LineStyle id="516">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="515">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="509">
+            <name>akola</name>
+            <styleUrl>#514</styleUrl>
+            <Polygon id="508">
+                <outerBoundaryIs>
+                    <LinearRing id="512">
+                        <coordinates>76.85,20.55,0.0 76.85,20.85,0.0 77.14999999999999,20.85,0.0 77.14999999999999,20.55,0.0 76.85,20.55,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

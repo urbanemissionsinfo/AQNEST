@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="892">
+        <Style id="899">
+            <LineStyle id="901">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="900">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="894">
+            <name>hyderabad</name>
+            <styleUrl>#899</styleUrl>
+            <Polygon id="893">
+                <outerBoundaryIs>
+                    <LinearRing id="897">
+                        <coordinates>78.0,17.15,0.0 78.0,17.65,0.0 78.8,17.65,0.0 78.8,17.15,0.0 78.0,17.15,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

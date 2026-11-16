@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="859">
+        <Style id="866">
+            <LineStyle id="868">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="867">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="861">
+            <name>madurai</name>
+            <styleUrl>#866</styleUrl>
+            <Polygon id="860">
+                <outerBoundaryIs>
+                    <LinearRing id="864">
+                        <coordinates>78.0,9.75,0.0 78.0,10.05,0.0 78.3,10.05,0.0 78.3,9.75,0.0 78.0,9.75,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="870">
+        <Style id="877">
+            <LineStyle id="879">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="878">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="872">
+            <name>thoothukudi</name>
+            <styleUrl>#877</styleUrl>
+            <Polygon id="871">
+                <outerBoundaryIs>
+                    <LinearRing id="875">
+                        <coordinates>77.9,8.55,0.0 77.9,8.950000000000001,0.0 78.30000000000001,8.950000000000001,0.0 78.30000000000001,8.55,0.0 77.9,8.55,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="474">
+        <Style id="481">
+            <LineStyle id="483">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="482">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="476">
+            <name>indore</name>
+            <styleUrl>#481</styleUrl>
+            <Polygon id="475">
+                <outerBoundaryIs>
+                    <LinearRing id="479">
+                        <coordinates>75.5,22.5,0.0 75.5,23.3,0.0 76.3,23.3,0.0 76.3,22.5,0.0 75.5,22.5,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

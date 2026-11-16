@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="463">
+        <Style id="470">
+            <LineStyle id="472">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="471">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="465">
+            <name>gwalior</name>
+            <styleUrl>#470</styleUrl>
+            <Polygon id="464">
+                <outerBoundaryIs>
+                    <LinearRing id="468">
+                        <coordinates>78.05,26.05,0.0 78.05,26.35,0.0 78.35,26.35,0.0 78.35,26.05,0.0 78.05,26.05,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

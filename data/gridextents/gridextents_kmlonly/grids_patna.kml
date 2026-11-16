@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="210">
+        <Style id="217">
+            <LineStyle id="219">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="218">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="212">
+            <name>patna</name>
+            <styleUrl>#217</styleUrl>
+            <Polygon id="211">
+                <outerBoundaryIs>
+                    <LinearRing id="215">
+                        <coordinates>84.85,25.4,0.0 84.85,25.799999999999997,0.0 85.44999999999999,25.799999999999997,0.0 85.44999999999999,25.4,0.0 84.85,25.4,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

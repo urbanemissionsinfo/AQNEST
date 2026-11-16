@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="584">
+        <Style id="591">
+            <LineStyle id="593">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="592">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="586">
+            <name>latur</name>
+            <styleUrl>#591</styleUrl>
+            <Polygon id="585">
+                <outerBoundaryIs>
+                    <LinearRing id="589">
+                        <coordinates>76.45,18.25,0.0 76.45,18.55,0.0 76.75,18.55,0.0 76.75,18.25,0.0 76.45,18.25,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

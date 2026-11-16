@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="287">
+        <Style id="294">
+            <LineStyle id="296">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="295">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="289">
+            <name>surat</name>
+            <styleUrl>#294</styleUrl>
+            <Polygon id="288">
+                <outerBoundaryIs>
+                    <LinearRing id="292">
+                        <coordinates>72.55,20.95,0.0 72.55,21.45,0.0 73.05,21.45,0.0 73.05,20.95,0.0 72.55,20.95,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

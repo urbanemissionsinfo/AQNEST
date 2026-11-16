@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="903">
+        <Style id="910">
+            <LineStyle id="912">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="911">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="905">
+            <name>nalgonda</name>
+            <styleUrl>#910</styleUrl>
+            <Polygon id="904">
+                <outerBoundaryIs>
+                    <LinearRing id="908">
+                        <coordinates>79.1,16.9,0.0 79.1,17.2,0.0 79.39999999999999,17.2,0.0 79.39999999999999,16.9,0.0 79.1,16.9,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

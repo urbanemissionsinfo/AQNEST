@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="353">
+        <Style id="360">
+            <LineStyle id="362">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="361">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="355">
+            <name>jammu</name>
+            <styleUrl>#360</styleUrl>
+            <Polygon id="354">
+                <outerBoundaryIs>
+                    <LinearRing id="358">
+                        <coordinates>74.7,32.6,0.0 74.7,32.9,0.0 75.0,32.9,0.0 75.0,32.6,0.0 74.7,32.6,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1013">
+        <Style id="1020">
+            <LineStyle id="1022">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="1021">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="1015">
+            <name>khurja</name>
+            <styleUrl>#1020</styleUrl>
+            <Polygon id="1014">
+                <outerBoundaryIs>
+                    <LinearRing id="1018">
+                        <coordinates>77.7,28.15,0.0 77.7,28.45,0.0 78.0,28.45,0.0 78.0,28.15,0.0 77.7,28.15,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

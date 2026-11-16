@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="925">
+        <Style id="932">
+            <LineStyle id="934">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="933">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="927">
+            <name>allahabad</name>
+            <styleUrl>#932</styleUrl>
+            <Polygon id="926">
+                <outerBoundaryIs>
+                    <LinearRing id="930">
+                        <coordinates>81.65,25.25,0.0 81.65,25.65,0.0 82.05000000000001,25.65,0.0 82.05000000000001,25.25,0.0 81.65,25.25,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

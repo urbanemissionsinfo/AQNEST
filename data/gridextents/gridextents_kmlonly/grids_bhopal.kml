@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="452">
+        <Style id="459">
+            <LineStyle id="461">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="460">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="454">
+            <name>bhopal</name>
+            <styleUrl>#459</styleUrl>
+            <Polygon id="453">
+                <outerBoundaryIs>
+                    <LinearRing id="457">
+                        <coordinates>77.2,23.05,0.0 77.2,23.45,0.0 77.60000000000001,23.45,0.0 77.60000000000001,23.05,0.0 77.2,23.05,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="386">
+        <Style id="393">
+            <LineStyle id="395">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="394">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="388">
+            <name>jamshedpur</name>
+            <styleUrl>#393</styleUrl>
+            <Polygon id="387">
+                <outerBoundaryIs>
+                    <LinearRing id="391">
+                        <coordinates>86.0,22.6,0.0 86.0,23.0,0.0 86.4,23.0,0.0 86.4,22.6,0.0 86.0,22.6,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

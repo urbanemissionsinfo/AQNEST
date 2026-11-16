@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1035">
+        <Style id="1042">
+            <LineStyle id="1044">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="1043">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="1037">
+            <name>meerut</name>
+            <styleUrl>#1042</styleUrl>
+            <Polygon id="1036">
+                <outerBoundaryIs>
+                    <LinearRing id="1040">
+                        <coordinates>77.55,28.85,0.0 77.55,29.150000000000002,0.0 77.85,29.150000000000002,0.0 77.85,28.85,0.0 77.55,28.85,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="518">
+        <Style id="525">
+            <LineStyle id="527">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="526">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="520">
+            <name>amravati</name>
+            <styleUrl>#525</styleUrl>
+            <Polygon id="519">
+                <outerBoundaryIs>
+                    <LinearRing id="523">
+                        <coordinates>77.6,20.75,0.0 77.6,21.05,0.0 77.89999999999999,21.05,0.0 77.89999999999999,20.75,0.0 77.6,20.75,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

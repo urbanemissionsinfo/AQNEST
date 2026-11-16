@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="320">
+        <Style id="327">
+            <LineStyle id="329">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="328">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="322">
+            <name>nalagarh</name>
+            <styleUrl>#327</styleUrl>
+            <Polygon id="321">
+                <outerBoundaryIs>
+                    <LinearRing id="325">
+                        <coordinates>76.6,30.85,0.0 76.6,31.150000000000002,0.0 76.89999999999999,31.150000000000002,0.0 76.89999999999999,30.85,0.0 76.6,30.85,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

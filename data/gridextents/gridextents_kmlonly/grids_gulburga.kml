@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="430">
+        <Style id="437">
+            <LineStyle id="439">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="438">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="432">
+            <name>gulburga</name>
+            <styleUrl>#437</styleUrl>
+            <Polygon id="431">
+                <outerBoundaryIs>
+                    <LinearRing id="435">
+                        <coordinates>76.7,17.2,0.0 76.7,17.5,0.0 77.0,17.5,0.0 77.0,17.2,0.0 76.7,17.2,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

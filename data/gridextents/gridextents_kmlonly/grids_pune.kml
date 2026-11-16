@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="628">
+        <Style id="635">
+            <LineStyle id="637">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="636">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="630">
+            <name>pune</name>
+            <styleUrl>#635</styleUrl>
+            <Polygon id="629">
+                <outerBoundaryIs>
+                    <LinearRing id="633">
+                        <coordinates>73.65,18.35,0.0 73.65,18.75,0.0 74.05000000000001,18.75,0.0 74.05000000000001,18.35,0.0 73.65,18.35,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

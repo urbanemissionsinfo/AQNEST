@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="947">
+        <Style id="954">
+            <LineStyle id="956">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="955">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="949">
+            <name>bareily</name>
+            <styleUrl>#954</styleUrl>
+            <Polygon id="948">
+                <outerBoundaryIs>
+                    <LinearRing id="952">
+                        <coordinates>79.3,28.25,0.0 79.3,28.55,0.0 79.6,28.55,0.0 79.6,28.25,0.0 79.3,28.25,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

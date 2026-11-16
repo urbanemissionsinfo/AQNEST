@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="782">
+        <Style id="789">
+            <LineStyle id="791">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="790">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="784">
+            <name>patiala</name>
+            <styleUrl>#789</styleUrl>
+            <Polygon id="783">
+                <outerBoundaryIs>
+                    <LinearRing id="787">
+                        <coordinates>76.25,30.15,0.0 76.25,30.549999999999997,0.0 76.85,30.549999999999997,0.0 76.85,30.15,0.0 76.25,30.15,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

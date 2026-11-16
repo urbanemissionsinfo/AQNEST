@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="23">
+        <Style id="30">
+            <LineStyle id="32">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="31">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="25">
+            <name>eluru</name>
+            <styleUrl>#30</styleUrl>
+            <Polygon id="24">
+                <outerBoundaryIs>
+                    <LinearRing id="28">
+                        <coordinates>80.95,16.55,0.0 80.95,16.85,0.0 81.25,16.85,0.0 81.25,16.55,0.0 80.95,16.55,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

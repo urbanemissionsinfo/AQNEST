@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="122">
+        <Style id="129">
+            <LineStyle id="131">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="130">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="124">
+            <name>vizianagaram</name>
+            <styleUrl>#129</styleUrl>
+            <Polygon id="123">
+                <outerBoundaryIs>
+                    <LinearRing id="127">
+                        <coordinates>83.25,18.0,0.0 83.25,18.3,0.0 83.55,18.3,0.0 83.55,18.0,0.0 83.25,18.0,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="936">
+        <Style id="943">
+            <LineStyle id="945">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="944">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="938">
+            <name>anpara</name>
+            <styleUrl>#943</styleUrl>
+            <Polygon id="937">
+                <outerBoundaryIs>
+                    <LinearRing id="941">
+                        <coordinates>82.5,23.95,0.0 82.5,24.349999999999998,0.0 82.9,24.349999999999998,0.0 82.9,23.95,0.0 82.5,23.95,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>

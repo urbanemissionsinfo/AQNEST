@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="56">
+        <Style id="63">
+            <LineStyle id="65">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+            <PolyStyle id="64">
+                <color>00ffffff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="58">
+            <name>nellore</name>
+            <styleUrl>#63</styleUrl>
+            <Polygon id="57">
+                <outerBoundaryIs>
+                    <LinearRing id="61">
+                        <coordinates>79.85,14.3,0.0 79.85,14.600000000000001,0.0 80.14999999999999,14.600000000000001,0.0 80.14999999999999,14.3,0.0 79.85,14.3,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>
